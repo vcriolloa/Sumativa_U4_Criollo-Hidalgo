@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Kobe Bryant | Logros</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: white;
+      text-align: center;
+      padding: 60px 12%;
+
+      /* FONDO A PANTALLA COMPLETA */
+      background-image: url("https://www.sandiegouniontribune.com/wp-content/uploads/migration/2020/01/26/0000016f-e3d2-df89-a3ff-e3f714e60001.jpg?w=1024&h=670");
+      background-size: cover;          /* OCUPA TODA LA PANTALLA */
+      background-position: center;     /* CENTRADO */
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* OSCURECER PARA LEGIBILIDAD */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      z-index: -1;
+    }
+
+    h1 {
+      color: #FDB927;
+      font-size: 42px;
+      margin-bottom: 30px;
+    }
+
+    video {
+      width: 360px;
+      border-radius: 15px;
+      margin-bottom: 40px;
+    }
+
+    .logro {
+      background: rgba(31, 31, 31, 0.85);
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    a {
+      color: #FDB927;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      body {
+        padding: 40px 6%;
+        background-position: center top;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      video {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Logros</h1>
+
+  <video controls>
+    <source src="GoEnhance-1eebcc43-0006-405a-82eb-52313e855d05.mp4" type="video/mp4">
+  </video>
+
+  <div class="logro">🏆 Cinco campeonatos de la NBA con Los Angeles Lakers</div>
+  <div class="logro">⭐ Jugador Más Valioso (MVP) de la temporada</div>
+  <div class="logro">🔥 18 veces seleccionado al All-Star Game</div>
+  <div class="logro">🏀 Dos veces MVP de las Finales</div>
+
+  <p><a href="KobeBryantindex.html">← Volver a la página principal</a></p>
+
+</body>
+</html>
